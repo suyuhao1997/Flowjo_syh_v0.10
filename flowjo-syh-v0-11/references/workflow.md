@@ -1,6 +1,6 @@
 # Workspace review
 
-Use Python 3.11 or newer with FlowKit, FlowIO, pandas and lxml in an isolated environment. The test environment used Python 3.13 and FlowKit 1.3.2. Use the existing compatible environment when available. On Windows, an environment beside the skill can be invoked with `.venv\Scripts\python.exe`.
+Use Python 3.11 or newer with lxml to list a WSP. Recalculation additionally needs FlowKit, FlowIO and pandas in a compatible isolated environment. The earlier test environment used Python 3.13 and FlowKit 1.3.2; recreate it if its Python interpreter has moved or been removed. Use an existing compatible environment when available.
 
 ## Recalculate
 

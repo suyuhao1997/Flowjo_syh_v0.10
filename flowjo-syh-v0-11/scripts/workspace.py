@@ -6,9 +6,6 @@ import json
 import sys
 from pathlib import Path
 from importlib.metadata import version
-import flowkit as fk
-import flowio
-import pandas as pd
 from lxml import etree as ET
 
 
@@ -48,6 +45,9 @@ def report(args):
             raise ValueError('--list requires --wsp')
         print(json.dumps(view, ensure_ascii=False, indent=2))
         return
+    import flowkit as fk
+    import flowio
+    import pandas as pd
     if not args.fcs or not args.out or bool(args.wsp) != bool(args.group):
         raise ValueError('Supply --fcs, --out and, only for WSP, --group')
     if args.out.exists():
