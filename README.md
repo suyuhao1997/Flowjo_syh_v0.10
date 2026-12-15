@@ -1,19 +1,19 @@
-# Flowjo_syh_v0.10
+# Flowjo_syh_v0.11
 
-A Codex skill for FlowJo workspace import, flow cytometry gate audits, GatingML analysis and native Layout Editor PDF export.
+Codex skill for local FlowJo WSP/FCS gate audits and browser-free Layout preparation.
 
-用于 FlowJo 工作区导入、流式细胞圈门核对、逐样本比例计算和高清 Layout 导出的 Codex 技能。使用已安装的 FlowJo，无需安装 FlowJo 插件。
+v0.11 removes the automatic FlowJo launcher. `scripts/layout.py` can prepare a separate WSP or reuse verified native PDFs, but it never starts FlowJo or a browser. New FlowJo-native PDFs require a separate export in the installed desktop application. The original v0.10 remains in the repository for reference; use v0.11 for new work.
 
 ## Install
 
-Copy the [flowjo-syh-v0-10](flowjo-syh-v0-10/) folder into your Codex skills directory. Use a local Python environment with FlowKit, FlowIO, pandas and lxml. A compatible example is Python 3.13 with `python -m pip install flowkit==1.3.2`. Start a new session and invoke `$flowjo-syh-v0-10`.
+Copy `flowjo-syh-v0-11/` into the Codex skills directory. For gate recalculation, use a compatible local Python environment with FlowKit, FlowIO, pandas and lxml. The Layout preparation script needs lxml. Start a new Codex session and invoke `$flowjo-syh-v0-11`.
 
-## Use
+## Scope
 
-- Review group membership and sample-specific gates from a FlowJo 10 WSP and explicitly supplied FCS files.
-- Export counts, full population paths, parent percentages, total percentages, package versions and file checksums.
-- Use a trusted, linked workspace with an existing layout and the locally installed FlowJo executable for native PDF exports. The command-line wrapper was tested on Windows. It does not install or distribute FlowJo.
-- Review the [workflow and examples](flowjo-syh-v0-10/references/workflow.md) before comparing analyses.
+- Review workspace groups, samples and sample-specific gates with explicitly supplied FCS files.
+- Export gate counts and percentages with denominators and provenance when compatible FlowKit dependencies are available.
+- Prepare a separate WSP for Layout Editor batching without launching an application.
+- Reuse existing native PDF exports only after input hashes and the layout identity match.
 
-This independent skill supports a subset of FlowJo workspaces via FlowKit. Confirm compatibility against your desktop analysis, especially for custom nodes or transforms. No study data, credentials, software binaries or activation files are included.
+See [the workflow](flowjo-syh-v0-11/references/workflow.md) for commands and limitations. No study data, credentials, FlowJo binaries or activation files are included.
 
