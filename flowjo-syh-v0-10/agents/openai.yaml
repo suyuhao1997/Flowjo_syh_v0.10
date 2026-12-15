@@ -1,0 +1,5 @@
+interface:
+  display_name: "Flowjo_syh_v0.10"
+  short_description: "导入 FlowJo 工作区，核对门内计数和分母，并导出高清 Layout 图"
+  default_prompt: "Use $flowjo-syh-v0-10 to inspect my FlowJo workspace, validate the sample and gate counts, and export the requested native layout."
+
